@@ -1,0 +1,11 @@
+<Solution>
+    <Folder Name="/Solution Items/"/>
+    <Folder Name="/src/">
+        <Project Path="src/Generator/Generator.csproj"/>
+        <Project Path="src/Shared/Shared.csproj"/>
+        <Project Path="src/Sorter/Sorter.csproj"/>
+    </Folder>
+    <Folder Name="/tests/">
+        <Project Path="tests/Tests/Tests.csproj"/>
+    </Folder>
+</Solution>
